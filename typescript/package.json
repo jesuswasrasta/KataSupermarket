@@ -3,7 +3,11 @@
   "version": "0.0.1",
   "description": "KataSupermarket in TypeScript.",
   "engines": {
-    "node": ">= 16.13 <17"
+    "node": ">=20"
+  },
+  "overrides": {
+    "glob@>=9.0.0 <15.0.0": "15.0.0",
+    "minimatch@>=7.0.0 <11.0.8": "11.0.8"
   },
   "devDependencies": {
     "@types/jest": "~27.5.0",
@@ -36,6 +40,6 @@
     "tslib": "~2.5.0"
   },
   "volta": {
-    "node": "16.13.0"
+    "node": "26.14.0"
   }
 }
