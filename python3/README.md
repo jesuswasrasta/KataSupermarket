@@ -4,7 +4,7 @@ This is the Python 3 version of the KataSupermarket.
 
 ## Getting Started
 
-1.  Make sure you have Python 3.8+ and pip installed.
+1.  Make sure you have Python 3.10+ and pip installed.
 2.  Create a virtual environment: `python -m venv .venv`
 3.  Activate the virtual environment:
     -   Windows: `.venv\Scripts\activate`

@@ -8,7 +8,7 @@ name = "katasupermarket"
 version = "0.1.0"
 description = "A Python 3 version of the KataSupermarket"
 readme = "README.md"
-requires-python = ">=3.8"
+requires-python = ">=3.10"
 
 [project.optional-dependencies]
-dev = ["pytest"]
+dev = ["pytest>=9.2.0"]
